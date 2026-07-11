@@ -1,0 +1,41 @@
+{
+  "product_name": "AI Agency Sales Objection Handler",
+  "version": "1.0.0",
+  "date": "2026-07-10",
+  "type": "Sales playbook with prompts and scripts",
+  "format": "Markdown reference guide",
+  "description": "50+ battle-tested objection handling scripts, the O.B.J.E.C.T. framework, 12 AI prompts for objection prep, and follow-up sequences across 10 objection categories. Designed specifically for AI automation agencies selling to SMBs and mid-market.",
+  "features": [
+    "50+ objection scripts across 10 categories",
+    "5-step O.B.J.E.C.T. Framework for any objection",
+    "12 drop-in AI prompts for ChatGPT/Claude objection prep",
+    "5 Objection-to-Opportunity conversion templates",
+    "Pre-call objection preparation worksheet",
+    "3 post-objection follow-up sequences",
+    "Industry-agnostic with customizable scripts",
+    "Zero fluff — scripts are ready to use immediately"
+  ],
+  "price_standalone": "$12",
+  "price_bundle": "$37 (AI Revenue Toolkit bundle — 36% off $58)",
+  "file": "ai-sales-objection-handler.md",
+  "file_size_bytes": 31309,
+  "complementary_products": [
+    "AI Sales Prompts Pack ($12)",
+    "AI Lead Gen Prompt Pack ($12)",
+    "Cold Email Swipe File PRO ($19)",
+    "AI Agency Growth Playbook ($17)"
+  ],
+  "target_audience": [
+    "AI automation agency sales teams",
+    "Freelance automation consultants",
+    "Agency owners training their sales team",
+    "B2B sales professionals selling automation services",
+    "Marketing agencies adding automation services"
+  ],
+  "monetization_paths": [
+    "Gumroad download at $12 standalone",
+    "AI Revenue Toolkit bundle inclusion at $37",
+    "Free chapter as email capture lead magnet",
+    "Wholesale to agencies at $6/unit (50+ qty)"
+  ]
+}
